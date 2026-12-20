@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project decisions
+
+- The early-access form posts from the browser straight to the owner's Formspree endpoint (`src/lib/early-access.ts`); there is no backend or database. Why: the owner chose Formspree as the lead destination.
+- Cream and dark sections re-point the semantic tokens with the `surface-cream` / `surface-dark` utilities in `src/styles.css` instead of separate colour classes. Why: one set of component classes works on both surfaces.
