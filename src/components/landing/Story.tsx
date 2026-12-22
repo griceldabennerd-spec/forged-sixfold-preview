@@ -1,4 +1,4 @@
-import mountains from "@/assets/mountains-range.webp.asset.json";
+import mountains from "@/assets/mountains-range.webp";
 
 import { Eyebrow, Tagline } from "./Brand";
 
@@ -6,7 +6,7 @@ export function Story() {
   return (
     <section id="story" className="relative isolate overflow-hidden">
       <img
-        src={mountains.url}
+        src={mountains}
         alt=""
         aria-hidden="true"
         loading="lazy"

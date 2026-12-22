@@ -1,6 +1,6 @@
 import { ArrowDown } from "lucide-react";
 
-import mountains from "@/assets/mountains-range.webp.asset.json";
+import mountains from "@/assets/mountains-range.webp";
 import { Button } from "@/components/ui/button";
 import { FLAVOURS } from "@/lib/flavours";
 
@@ -18,7 +18,7 @@ export function Hero() {
   return (
     <section id="top" className="relative isolate overflow-hidden pt-16">
       <img
-        src={mountains.url}
+        src={mountains}
         alt=""
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-[46%] w-full object-cover object-bottom opacity-45 mix-blend-lighten [mask-image:linear-gradient(to_bottom,transparent,black_55%)]"

@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
 import { Check, Loader2 } from "lucide-react";
 
-import lineup from "@/assets/lineup-cream.webp.asset.json";
+import lineup from "@/assets/lineup-cream.webp";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -75,7 +75,7 @@ export function EarlyAccess() {
             announcements and a first look at what's ahead.
           </p>
           <img
-            src={lineup.url}
+            src={lineup}
             alt="The four FORGED flavour concepts in the cream colourway"
             width={1335}
             height={923}

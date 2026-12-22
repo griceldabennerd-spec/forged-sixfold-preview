@@ -33,3 +33,4 @@ use the editor.
 
 - The early-access form posts from the browser straight to the owner's Formspree endpoint (`src/lib/early-access.ts`); there is no backend or database. Why: the owner chose Formspree as the lead destination.
 - Cream and dark sections re-point the semantic tokens with the `surface-cream` / `surface-dark` utilities in `src/styles.css` instead of separate colour classes. Why: one set of component classes works on both surfaces.
+- Page images are real `.webp` files in `src/assets`, imported directly, not Lovable CDN asset pointers. Why: the site is also deployed from GitHub to Vercel, where `/__l5e/` asset URLs do not exist.
