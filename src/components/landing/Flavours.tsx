@@ -64,8 +64,8 @@ export function Flavours() {
                   key={colourway}
                   src={flavour.cans[colourway]}
                   alt={`FORGED ${flavour.name} can concept, ${colourway} colourway`}
-                  width={340}
-                  height={918}
+                  width={337}
+                  height={946}
                   loading="lazy"
                   className="rise-in relative h-[86%] w-auto drop-shadow-[0_24px_30px_rgb(0_0_0/0.6)] transition-transform duration-500 group-hover:-translate-y-2 group-hover:rotate-2"
                 />

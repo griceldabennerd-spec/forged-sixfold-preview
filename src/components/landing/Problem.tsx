@@ -35,8 +35,8 @@ export function Problem() {
           <img
             src={can.cans.black}
             alt="FORGED can concept, black colourway"
-            width={349}
-            height={919}
+            width={363}
+            height={948}
             loading="lazy"
             className="relative h-auto w-[42%] max-w-[190px] rotate-[7deg] drop-shadow-[0_30px_30px_rgb(0_0_0/0.35)]"
           />

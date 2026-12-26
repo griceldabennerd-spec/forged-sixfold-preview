@@ -77,8 +77,8 @@ export function EarlyAccess() {
           <img
             src={lineup}
             alt="The four FORGED flavour concepts in the cream colourway"
-            width={1335}
-            height={923}
+            width={1358}
+            height={947}
             loading="lazy"
             className="mt-12 hidden h-auto w-full max-w-md drop-shadow-[0_24px_24px_rgb(0_0_0/0.28)] lg:block"
           />

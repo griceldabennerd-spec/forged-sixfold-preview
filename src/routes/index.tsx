@@ -1,10 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 import { Benefits } from "@/components/landing/Benefits";
+import { Components } from "@/components/landing/Components";
 import { EarlyAccess } from "@/components/landing/EarlyAccess";
 import { Flavours } from "@/components/landing/Flavours";
 import { Hero } from "@/components/landing/Hero";
 import { Problem } from "@/components/landing/Problem";
+import { Purpose } from "@/components/landing/Purpose";
 import { SiteFooter } from "@/components/landing/SiteFooter";
 import { SiteNav } from "@/components/landing/SiteNav";
 import { Story } from "@/components/landing/Story";
@@ -37,8 +39,10 @@ function Index() {
         <Hero />
         <Problem />
         <Benefits />
+        <Components />
         <Flavours />
         <Story />
+        <Purpose />
         <EarlyAccess />
       </main>
       <SiteFooter />

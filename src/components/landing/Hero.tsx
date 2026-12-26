@@ -80,8 +80,8 @@ export function Hero() {
                 <img
                   src={flavour.cans.black}
                   alt={`FORGED ${flavour.name} can, black colourway concept`}
-                  width={340}
-                  height={918}
+                  width={337}
+                  height={946}
                   fetchPriority="high"
                   className="h-auto w-full drop-shadow-[0_30px_40px_rgb(0_0_0/0.75)]"
                 />

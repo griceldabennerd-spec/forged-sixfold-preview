@@ -4,8 +4,10 @@ import { Wordmark } from "./Brand";
 
 const LINKS = [
   { href: "#benefits", label: "The Drink" },
+  { href: "#inside", label: "Inside" },
   { href: "#flavours", label: "Flavours" },
   { href: "#story", label: "Our Story" },
+  { href: "#purpose", label: "Purpose" },
 ];
 
 export function SiteNav() {
@@ -15,7 +17,7 @@ export function SiteNav() {
         <a href="#top" aria-label="FORGED, back to top" className="text-2xl">
           <Wordmark />
         </a>
-        <nav aria-label="Page sections" className="hidden items-center gap-9 md:flex">
+        <nav aria-label="Page sections" className="hidden items-center gap-7 lg:flex">
           {LINKS.map((link) => (
             <a
               key={link.href}
