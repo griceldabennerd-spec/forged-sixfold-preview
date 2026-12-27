@@ -54,6 +54,26 @@ export const COMPONENTS: FormulaComponent[] = [
   },
 ];
 
+/**
+ * Smaller parts of the concept, shown briefly under the three main components.
+ * Same rules: a status on each, no quantities, no health benefits, and no
+ * adaptogen named until the owner chooses one.
+ */
+export const EXTRAS: { id: "fibre" | "adaptogens"; title: string; status: string; copy: string }[] = [
+  {
+    id: "fibre",
+    title: "Prebiotic Fibre",
+    status: "Proposed",
+    copy: "A prebiotic fibre is proposed as part of the formula, sitting alongside the daily nutrition. The source and the amount are still being worked out.",
+  },
+  {
+    id: "adaptogens",
+    title: "Adaptogens",
+    status: "Under investigation",
+    copy: "We're also exploring whether adaptogens have a place in FORGED. No specific ingredients have been selected yet.",
+  },
+];
+
 /** FORGED commits 4% of annual net profits, split equally: 1% per pillar. */
 export const PROFIT_SHARE_PERCENT = 4;
 

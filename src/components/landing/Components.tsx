@@ -1,10 +1,11 @@
-import { Leaf, ShieldCheck, Zap } from "lucide-react";
+import { Leaf, ShieldCheck, Sprout, Wheat, Zap } from "lucide-react";
 
-import { COMPONENTS } from "@/lib/formula";
+import { COMPONENTS, EXTRAS } from "@/lib/formula";
 
 import { Eyebrow } from "./Brand";
 
 const ICONS = { vitamins: ShieldCheck, energy: Zap, greens: Leaf };
+const EXTRA_ICONS = { fibre: Wheat, adaptogens: Sprout };
 
 export function Components() {
   return (
@@ -95,11 +96,43 @@ export function Components() {
           })}
         </ol>
 
+        <div className="mt-16 lg:mt-20">
+          <p className="eyebrow reveal flex items-center gap-3 text-muted-foreground">
+            <span aria-hidden="true" className="h-px w-10 bg-border" />
+            Also in development
+          </p>
+          <ul className="mt-6 grid gap-6 md:grid-cols-2">
+            {EXTRAS.map((extra) => {
+              const Icon = EXTRA_ICONS[extra.id];
+              return (
+                <li
+                  key={extra.id}
+                  className="surface-dark reveal flex gap-5 p-7 shadow-2xl sm:gap-7 sm:p-9"
+                >
+                  <span className="flex size-14 shrink-0 items-center justify-center bg-primary text-primary-foreground">
+                    <Icon aria-hidden="true" className="size-7" strokeWidth={1.5} />
+                  </span>
+                  <div className="min-w-0">
+                    <p className="eyebrow inline-flex items-center gap-2.5 border border-border px-3 py-1.5 text-[0.6875rem] text-foreground">
+                      <span aria-hidden="true" className="size-1.5 rounded-full bg-primary" />
+                      {extra.status}
+                    </p>
+                    <h3 className="headline mt-5 text-3xl sm:text-4xl">{extra.title}</h3>
+                    <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+                      {extra.copy}
+                    </p>
+                  </div>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+
         <p className="reveal mt-12 max-w-3xl border-l-2 border-primary pl-5 text-sm leading-relaxed text-muted-foreground">
           <strong className="font-semibold text-foreground">The formula is still in development.</strong>{" "}
           Nothing shown here is a confirmed final inclusion. The vitamin and mineral counts reflect
-          our current working formula, caffeine and L-theanine are proposed, and the greens are
-          candidates under investigation. Ingredients and amounts may change before launch.
+          our current working formula; caffeine, L-theanine and prebiotic fibre are proposed; and the
+          greens and adaptogens are under investigation. Ingredients and amounts may change before launch.
         </p>
       </div>
     </section>
