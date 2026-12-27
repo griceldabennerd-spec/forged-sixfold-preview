@@ -6,12 +6,12 @@ import { FLAVOURS } from "@/lib/flavours";
 
 import { Tagline, Wordmark } from "./Brand";
 
-// Staggered product arrangement: each can gets its own lift, tilt and entrance delay.
+// Mirrored product arrangement: outer cans sit lower and tilt outwards, inner cans sit higher.
 const ARRANGEMENT = [
   "translate-y-[5%] -rotate-[5deg] [animation-delay:150ms]",
   "-translate-y-[3%] -rotate-[1.5deg] [animation-delay:300ms] z-10",
-  "translate-y-[1%] rotate-[1.5deg] [animation-delay:450ms] z-10",
-  "-translate-y-[6%] rotate-[5deg] [animation-delay:600ms]",
+  "-translate-y-[3%] rotate-[1.5deg] [animation-delay:450ms] z-10",
+  "translate-y-[5%] rotate-[5deg] [animation-delay:600ms]",
 ];
 
 export function Hero() {
@@ -75,7 +75,7 @@ export function Hero() {
             {FLAVOURS.map((flavour, i) => (
               <li
                 key={flavour.name}
-                className={`can-in -mx-[1.2%] w-[25%] max-w-[190px] transition-transform duration-500 hover:-translate-y-[6%] ${ARRANGEMENT[i] ?? ""}`}
+                className={`can-in relative -mx-[1.2%] aspect-[330/944] w-[25%] max-w-[190px] transition-transform duration-500 hover:-translate-y-[6%] ${ARRANGEMENT[i] ?? ""}`}
               >
                 <img
                   src={flavour.cans.black}
@@ -83,7 +83,7 @@ export function Hero() {
                   width={337}
                   height={946}
                   fetchPriority="high"
-                  className="h-auto w-full drop-shadow-[0_30px_40px_rgb(0_0_0/0.75)]"
+                  className="absolute left-0 top-0 h-full w-auto max-w-none drop-shadow-[0_30px_40px_rgb(0_0_0/0.75)]"
                 />
               </li>
             ))}
